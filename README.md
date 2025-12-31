@@ -9,4 +9,4 @@ Steps to use jiggler:
 4. Activate the virtual environment.
 5. Run `uv pip install pyautogui`.
 6. Run `uv run mouse_jiggler.py`.
-7. Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to stop the mouse jiggler.
+7. Press <kbd>Ctrl</kbd>+<kbd>C</kbd> to stop the mouse jiggler.
