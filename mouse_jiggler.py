@@ -5,11 +5,12 @@ import pyautogui
 
 screen_width, screen_height = pyautogui.size()
 print("Mouse jiggler started. Press Ctrl+C in the terminal to stop.")
+pyautogui.moveTo(x=screen_width // 2, y=screen_height // 2, duration=0.1)
 
 try:
     while True:
-        x = random.randint(0, int(screen_width * 0.75))
-        y = random.randint(0, int(screen_height * 0.75))
+        x = random.randint(0, 10)
+        y = random.randint(0, 10)
 
         pyautogui.moveTo(x, y, duration=0.1)
 
